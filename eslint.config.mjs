@@ -13,6 +13,12 @@ const eslintConfig = defineConfig([
     "build/**",
     "next-env.d.ts",
   ]),
+  {
+    "extends": ["next/core-web-vitals"],
+    "rules": {
+      "react/jsx-max-props-per-line": "off"
+    }
+  }
 ]);
 
 export default eslintConfig;
